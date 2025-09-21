@@ -1,0 +1,116 @@
+.navlogo{
+    height:80px
+}
+.massbody{
+    background-image: url(https://img.freepik.com/free-vector/abstract-black-lines-geometric-background_677411-2748.jpg);
+    background-repeat: no-repeat;  
+    background-size: cover;         
+    background-position: center;
+}
+
+.body-section{
+    height: 85vh;
+    border: 50px red ;
+}
+.box-left{
+    color: white;
+    height: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: right;
+    padding-left: 200px;
+
+}
+.box-right{
+ color: aliceblue;
+}.para{
+    color: aliceblue;
+    font-size: 15px;
+}
+.about{
+    color: white;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+}
+.aboutpara{
+    color: white;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+.card{
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 20px;
+}
+.cardh1{
+    padding-top: 20px;
+    text-align: center;
+
+
+}
+.cardp{
+    text-align: center;
+    font-size: 20px;
+}
+.workshop{
+    color: white;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+}
+.work{
+    color: white;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+}
+.wp{
+    color: white;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+.contactinfo{
+ 
+    font-style: oblique;
+    font-size: 20px;
+    color: white;
+    text-align: center;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.icon-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    margin-top: 10px;           
+}
+
+.icon {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+   html {
+        scroll-behavior: smooth; 
+      }
+      section {
+        min-height: 100vh;
+        padding: 100px 0;
+      }
+      body {
+        padding-top: 70px;
+      }
+navbar-brand img{
+    width: 50px;
+    padding: 15px;
+}
+
+
